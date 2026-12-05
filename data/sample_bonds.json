@@ -1,0 +1,254 @@
+{
+  "bonds": [
+    {
+      "bond_id": "FIXED-SEMI",
+      "currency": "INR",
+      "face_value": "1000",
+      "coupon_rate": "0.075",
+      "issue_date": "2025-01-01",
+      "maturity_date": "2030-01-01",
+      "coupon_frequency": 2,
+      "day_count": "ACT_365F",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "WEEKEND_ONLY",
+      "market": {
+        "settlement_date": "2026-01-15",
+        "yield": "0.08"
+      }
+    },
+    {
+      "bond_id": "YTM-FROM-PRICE",
+      "currency": "INR",
+      "face_value": "1000",
+      "coupon_rate": "0.075",
+      "issue_date": "2025-01-01",
+      "maturity_date": "2030-01-01",
+      "coupon_frequency": 2,
+      "day_count": "30_360_BOND",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "WEEKEND_ONLY",
+      "market": {
+        "settlement_date": "2026-01-15",
+        "target_clean_price": "98.25"
+      }
+    },
+    {
+      "bond_id": "ICMA-LONG-STUB",
+      "currency": "INR",
+      "face_value": "1000",
+      "coupon_rate": "0.075",
+      "issue_date": "2025-02-10",
+      "maturity_date": "2030-01-01",
+      "coupon_frequency": 2,
+      "day_count": "ACT_ACT_ICMA",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "WEEKEND_ONLY",
+      "market": {
+        "settlement_date": "2026-01-15",
+        "yield": "0.071"
+      },
+      "first_coupon_date": "2026-01-01"
+    },
+    {
+      "bond_id": "ZERO-5Y",
+      "currency": "INR",
+      "face_value": "1000",
+      "issue_date": "2025-01-01",
+      "maturity_date": "2030-01-01",
+      "coupon_frequency": 1,
+      "day_count": "ACT_ACT_ISDA",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "WEEKEND_ONLY",
+      "market": {
+        "settlement_date": "2026-01-15",
+        "yield": "0.072"
+      },
+      "bond_type": "ZERO"
+    },
+    {
+      "bond_id": "AMORTISING-QTR",
+      "currency": "INR",
+      "face_value": "1000",
+      "coupon_rate": "0.095",
+      "issue_date": "2025-01-01",
+      "maturity_date": "2030-01-01",
+      "coupon_frequency": 4,
+      "day_count": "ACT_365F",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "WEEKEND_ONLY",
+      "market": {
+        "settlement_date": "2026-01-15",
+        "yield": "0.092"
+      },
+      "amortization": [
+        {
+          "date": "2027-01-01",
+          "amount": "200"
+        },
+        {
+          "date": "2028-01-01",
+          "amount": "200"
+        },
+        {
+          "date": "2029-01-01",
+          "amount": "200"
+        }
+      ]
+    },
+    {
+      "bond_id": "FLOATER-CURVE",
+      "currency": "INR",
+      "face_value": "1000",
+      "issue_date": "2025-01-01",
+      "maturity_date": "2030-01-01",
+      "coupon_frequency": 4,
+      "day_count": "ACT_360",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "calendar": "WEEKEND_ONLY",
+      "market": {
+        "settlement_date": "2026-01-15",
+        "curve": {
+          "as_of": "2026-01-15",
+          "compounding_frequency": 0,
+          "points": [
+            {
+              "tenor_years": "0.25",
+              "zero_rate": "0.0640"
+            },
+            {
+              "tenor_years": "1",
+              "zero_rate": "0.0665"
+            },
+            {
+              "tenor_years": "3",
+              "zero_rate": "0.0690"
+            },
+            {
+              "tenor_years": "5",
+              "zero_rate": "0.0712"
+            },
+            {
+              "tenor_years": "10",
+              "zero_rate": "0.0735"
+            }
+          ]
+        }
+      },
+      "bond_type": "FLOATING",
+      "spread": "0.0120",
+      "fixings": [
+        {
+          "date": "2026-01-01",
+          "rate": "0.0650"
+        }
+      ]
+    },
+    {
+      "bond_id": "CALLABLE-YTW",
+      "currency": "INR",
+      "face_value": "1000",
+      "coupon_rate": "0.09",
+      "issue_date": "2025-01-01",
+      "maturity_date": "2030-01-01",
+      "coupon_frequency": 2,
+      "day_count": "30E_360",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "WEEKEND_ONLY",
+      "market": {
+        "settlement_date": "2026-01-15",
+        "target_clean_price": "103.50"
+      },
+      "call_schedule": [
+        {
+          "date": "2028-01-01",
+          "price": "101"
+        },
+        {
+          "date": "2029-01-01",
+          "price": "100.5"
+        }
+      ]
+    },
+    {
+      "bond_id": "CURVE-Z-SPREAD",
+      "currency": "INR",
+      "face_value": "1000",
+      "coupon_rate": "0.075",
+      "issue_date": "2025-01-01",
+      "maturity_date": "2030-01-01",
+      "coupon_frequency": 2,
+      "day_count": "ACT_365F",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "CUSTOM",
+      "market": {
+        "settlement_date": "2026-01-15",
+        "curve": {
+          "as_of": "2026-01-15",
+          "compounding_frequency": 0,
+          "points": [
+            {
+              "tenor_years": "0.25",
+              "zero_rate": "0.0640"
+            },
+            {
+              "tenor_years": "1",
+              "zero_rate": "0.0665"
+            },
+            {
+              "tenor_years": "3",
+              "zero_rate": "0.0690"
+            },
+            {
+              "tenor_years": "5",
+              "zero_rate": "0.0712"
+            },
+            {
+              "tenor_years": "10",
+              "zero_rate": "0.0735"
+            }
+          ]
+        },
+        "target_clean_price": "99.10"
+      },
+      "holidays": [
+        "2026-01-26",
+        "2026-08-15",
+        "2027-01-26"
+      ]
+    },
+    {
+      "bond_id": "EX-COUPON-MONTHLY",
+      "currency": "INR",
+      "face_value": "1000",
+      "coupon_rate": "0.075",
+      "issue_date": "2025-01-31",
+      "maturity_date": "2028-01-31",
+      "coupon_frequency": 12,
+      "day_count": "ACT_365F",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "WEEKEND_ONLY",
+      "market": {
+        "settlement_date": "2026-01-28",
+        "yield": "0.0825"
+      },
+      "ex_coupon_days": 7,
+      "end_of_month": true
+    },
+    {
+      "bond_id": "BAD-CONVENTION",
+      "currency": "INR",
+      "face_value": "1000",
+      "coupon_rate": "0.075",
+      "issue_date": "2025-01-01",
+      "maturity_date": "2030-01-01",
+      "coupon_frequency": 2,
+      "day_count": "ACT_364",
+      "business_day_convention": "FOLLOWING",
+      "calendar": "WEEKEND_ONLY",
+      "market": {
+        "settlement_date": "2026-01-15",
+        "yield": "0.08"
+      }
+    }
+  ]
+}

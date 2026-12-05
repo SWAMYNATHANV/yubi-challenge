@@ -1,0 +1,48 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "logical_cpus": 2
+  },
+  "seed": 2026,
+  "latency": {
+    "5y_semiannual_from_yield": {
+      "runs": 2000,
+      "p50_ms": 0.309,
+      "p95_ms": 0.382,
+      "p99_ms": 0.478
+    },
+    "5y_semiannual_solve_ytm": {
+      "runs": 2000,
+      "p50_ms": 0.732,
+      "p95_ms": 0.884,
+      "p99_ms": 1.002
+    },
+    "30y_monthly_from_yield": {
+      "runs": 400,
+      "p50_ms": 5.796,
+      "p95_ms": 9.187,
+      "p99_ms": 12.314
+    },
+    "30y_monthly_solve_ytm": {
+      "runs": 400,
+      "p50_ms": 7.754,
+      "p95_ms": 14.176,
+      "p99_ms": 14.851
+    }
+  },
+  "batch": {
+    "workers_1": {
+      "bonds": 5000,
+      "median_seconds": 5.884,
+      "bonds_per_second": 850
+    },
+    "workers_2": {
+      "bonds": 5000,
+      "median_seconds": 3.568,
+      "bonds_per_second": 1401
+    }
+  },
+  "peak_rss_mb_parent": 672.0
+}

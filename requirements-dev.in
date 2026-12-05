@@ -1,0 +1,5 @@
+# Test-only dependencies. The engine itself uses the Python standard library only.
+pytest==9.1.1
+QuantLib==1.44
+scipy==1.18.1
+numpy==2.5.3
