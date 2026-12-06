@@ -2,8 +2,8 @@
 
 **Candidate Name:** Swamynathan Vijayakumar
 **Institution & Roll Identifier:** VIT-AP University | 23BCB7041
-**GitHub Repository Link:** [URL]  
-**Target Commit Hash:** [SHA]
+**GitHub Repository Link:** [https://github.com/SWAMYNATHANV/yubi-challenge]  
+**Target Commit Hash:** [42fea60ec90e54b5253fd7af4965277ed349caf4]
 
 ## 1. Problem Definition
 Turn a bond term sheet and market input into an auditable valuation: dated cash flows, accrued interest, clean and dirty price, yield and risk. Small convention errors (day count, stubs, holidays) silently misprice, so identical inputs must give identical results and anything unsupported must be rejected. Demand elasticity is estimated from price and quantity observations.
